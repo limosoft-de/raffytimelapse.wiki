@@ -1,4 +1,3 @@
-# Importing - Step-by-Step
 There are several ways to import images into the Raffy Timelapse timeline. Choose whichever is most comfortable for you to use.
 
 ### Drag and Drop
