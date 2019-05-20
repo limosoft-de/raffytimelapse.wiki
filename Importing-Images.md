@@ -1,10 +1,3 @@
-# Supported image formats
-Currently, Raffy Timelapse can handle the following formats. If your images are in any other format, please convert them before using Raffy Timelapse.
-
-* .jpg/.jpeg
-* .png
-* .bmp
-
 # Importing - Step-by-Step
 There are several ways to import images into the Raffy Timelapse timeline. Choose whichever is most comfortable for you to use.
 
@@ -16,3 +9,10 @@ If you haven't imported any images yet, you can simply click on the "Browse" but
 However, you can always browse for new images from the top menu. Simply go to `File` → `Import Images` and select the files you want to import. 
 
 There is also keyboard shortcut for this action. Simply click `Ctrl` + `I` on your keyboard at the same time.
+
+# Supported image formats
+Currently, Raffy Timelapse can handle the following formats. If your images are in any other format, please convert them before using Raffy Timelapse.
+
+* .jpg/.jpeg
+* .png
+* .bmp
